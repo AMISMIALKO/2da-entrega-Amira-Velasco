@@ -1,0 +1,85 @@
+
+/* --------------------
+   RESET / BASE
+---------------------*/
+:root{
+  --rosa:#f7dce8;
+  --rosa-osc:#e4b8ce;
+  --texto:#343a40;
+  --bg:#fff;
+}
+
+*{box-sizing:border-box;}
+html,body{height:100%;}
+body{
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Inter, Arial, sans-serif;
+  color:var(--texto);
+  background:var(--bg);
+}
+
+/* Contenedor principal para sticky footer */
+.site{
+  min-height:100dvh;
+  display:flex;
+  flex-direction:column;
+}
+
+/* --------------------
+   HEADER (BEM)
+---------------------*/
+.header{background:#fff;}
+.header__logo{font-weight:700; letter-spacing:.5px;}
+.header__menu .nav-link{font-weight:500;}
+.header__menu .nav-link:hover{color:#b8327c;}
+
+/* --------------------
+   HERO con imagen de fondo (Mobile first)
+---------------------*/
+.hero{
+  position:relative;
+  min-height:46dvh;
+  background: url('../assets/img/hero.jpg') center/cover no-repeat;
+}
+.hero__overlay{
+  background:linear-gradient(0deg, rgba(255,255,255,.65), rgba(255,255,255,.65));
+  height:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:3rem 0;
+}
+.hero__title{font-size:clamp(1.8rem, 2.5vw + 1rem, 3rem); margin-bottom:.25rem;}
+.hero__subtitle{opacity:.8; margin-bottom:1rem;}
+.hero__btn{background-color:#d85ba6; border:none;}
+.hero__btn:hover{background-color:#c14c95;}
+
+/* --------------------
+   SECCIONES
+---------------------*/
+.section-title{
+  display:inline-block;
+  border-bottom:3px solid var(--rosa-osc);
+  padding-bottom:.4rem;
+  margin-bottom:1rem;
+}
+
+.service-card{border:1px solid var(--rosa-osc) !important; background:var(--rosa);}
+.project-card img{object-fit:cover; height:180px;}
+
+/* --------------------
+   FOOTER
+---------------------*/
+.footer{background:var(--rosa);}
+
+/* --------------------
+   MEDIA QUERIES (desde tablet)
+---------------------*/
+@media (min-width:768px){
+  .hero{min-height:56dvh;}
+  nav.header__nav .container{max-width:960px;}
+}
+
+/* Desktop grande */
+@media (min-width:1200px){
+  .hero{min-height:64dvh;}
+}
